@@ -1,4 +1,4 @@
-"""Check the release, identify the plotted cadences, and repeat numeric measurements."""
+"""Check the release, link cadences and replay the photometry and timing checks."""
 
 import argparse
 import json
@@ -128,7 +128,9 @@ def compare(records, name, tolerance=1e-6):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "--full", action="store_true", help="Recompute available spatial and ground tests"
+        "--full",
+        action="store_true",
+        help="Also check the conversion of barycentric times to UTC with Astropy",
     )
     args = parser.parse_args()
     check_files()
@@ -146,6 +148,9 @@ def main():
     print(
         f"{ROOT.name}: hashes, {len(links)} matched exposures, {len(maps)} aperture maps and local timing checks passed"
     )
+    import forecast
+
+    forecast.check(utc=args.full)
     if args.full and (ROOT / "scripts/localize.py").exists():
         import localize
 

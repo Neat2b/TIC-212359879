@@ -16,9 +16,9 @@ python -B scripts/retime.py
 python -B scripts/plot.py
 ```
 
-On Windows use the corresponding Python environment activation command. All generated files go to `build/`, which is ignored by Git. The verifier checks the SHA-256 manifest and recomputes exposure links, fixed apertures, difference maps and local timing. Full mode also repeats additional numeric tests where present. The rendering can differ with fonts and library versions. [Tested versions](../results/provenance/environment.json) are recorded separately.
+On Windows use the corresponding Python environment activation command. All generated files go to `build/`, which is ignored by Git. The verifier checks the SHA-256 manifest and recomputes exposure links, fixed apertures, difference maps and local timing. The default run also checks all seven barycentric times per forecast against the paired samples. Full mode checks their UTC conversion with Astropy. Run `python -B scripts/forecast.py` for just the timing check. Offline Earth orientation tables may warn about future dates. Update the timing inputs before planning observations. The rendering can differ with fonts and library versions. [Tested versions](../results/provenance/environment.json) are recorded separately.
 
-The separate two-star profile extraction, its position analysis and the time-blind search are reported results. The offline test remeasures the pixels at the fixed windows and fits local centers to the four displayed shallow events.
+The two-star extraction, its position analysis, the alternative searches and the original fit samples are archived inputs. Replaying the projections checks the arithmetic conditional on those inputs. The offline test remeasures the pixels at the fixed windows and fits local centers to the four displayed shallow events.
 
 ## Optional comparison with MAST
 

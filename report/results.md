@@ -12,6 +12,17 @@ The four fitted positions fall on the side of the target toward the brighter TIC
 
 [All 11 tests](../results/tables/all_tests.csv) · [Fixed-aperture results](fixed-apertures.md) · [Four position fits](../figures/positions.png)
 
+## Does the result survive a different search?
+
+| Test | Result |
+|---|---|
+| [Four equally spaced dips](../results/tables/four_event_search.csv) | With the deep event left in, the highest minimum score across four events occurred in this field at 16.5972 days. The trial width was 5 hours. |
+| [Box search on the fitted target flux](../results/tables/box_search.csv) | The strongest period was 20.5225 days with the deep dip untreated. Fitting that dip or excluding it gave 16.605 days. |
+| [Quick-Look Pipeline photometry](../results/tables/qlp_search.csv) | The default detrended light curve favored 14.4525 days. None of 18 combinations of star, aperture and cleaning method put the four-event sequence first. |
+| [Single events with the times withheld](../results/tables/withheld_times.csv) | The proposed shallow events ranked 56th in Sector 3 and second in Sector 108. Their scores of 1.71 and 4.65 fell below the required 6. The previously reported deep event in Sector 3 passed. |
+
+The Sector 108 match is suggestive. The Sector 3 search had little sensitivity to shallow signals. These tests reuse the same observations, and several were designed after inspecting the four dips. They do not give a survey-wide false-alarm rate. Details are in the [methods](methods.md).
+
 ### All displayed windows
 
 | TDB date | Sector | Cycle | Reference BTJD | Loss (ppt) | Scatter scale (ppt) |

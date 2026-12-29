@@ -1,0 +1,14 @@
+{
+  "inputs": {
+    "212359879": {
+      "sha": "f9547e7aba983d54eb6b957c614ab81569d9f7b62dec3acad22cb9bcbc7ed2f9",
+      "url": "https://archive.stsci.edu/hlsps/qlp/s0097/0000/0002/1235/9879/hlsp_qlp_tess_ffi_s0097-0000000212359879_tess_v01_llc.fits"
+    },
+    "212359877": {
+      "sha": "17fb6d3e250cb49a19a08c07aa37bcf06915256d5f1a768da60df14c948171fb",
+      "url": "https://archive.stsci.edu/hlsps/qlp/s0097/0000/0002/1235/9877/hlsp_qlp_tess_ffi_s0097-0000000212359877_tess_v01_llc.fits"
+    }
+  },
+  "test": "Retrospective salience check only. Uniform 36001-frequency BLS, 2 to 26 days, six durations, three detrended aperture columns, unweighted. All use quality zero. Clip uses a symmetric 5.5 MAD-sigma cut. The last branch also masks the known deeper event. Success requires a strongest period within 0.20 d of 16.60 and all four midpoints within 0.08 d. These reductions share the same exposures.",
+  "table_sha256": "e0b2bd6300808ae74fbd67ba109fa1985ed5c6fc64b5189e61e668a38eca5fae"
+}

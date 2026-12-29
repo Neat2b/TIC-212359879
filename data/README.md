@@ -32,3 +32,11 @@
 | [timing_summary.csv](../results/tables/timing_summary.csv) | Equal-weight regression of local centers against assumed integer cycles. Residual RMS is omitted for exactly two centers. |
 
 The [analysis manifest](../results/provenance/analysis_manifest.json) records the published starting event, working parameters, counts and coordinate conventions. The [archive inventory](../results/provenance/tess_file_inventory.csv) supplies public MAST requests and the original ZIP and FITS checksums. Look up each sector within its own target directory.
+
+## Forecasts and search checks
+
+[timing_samples.npz](timing_samples.npz) contains five numeric arrays, `s97`, `s97_108`, `low`, `binary` and `deep`. Each row is a joint sample. The seven columns give epoch (BTJD), event step (days), odd-cycle offset (days), then signed first and last contact offsets for even cycles and for odd cycles (days). Read with `numpy.load(..., allow_pickle=False)`. [forecast.py](../scripts/forecast.py) maps these keys to the table.
+
+[predictions.csv](../results/tables/predictions.csv) has 22 successive shallow cycles under four hypotheses plus eight trial deep events. Each unqualified start, mid or end is a median. Suffixes `p025` and `p975` give marginal percentiles 2.5 and 97.5. UTC values are rounded to a minute. BTJD values preserve precision for numerical checks. `draws` counts the samples reused across cycles within each model. `reference_model` marks an example for planning only. See the [timing methods](../report/methods.md).
+
+The [withheld-time matches](../results/tables/withheld_times.csv), [four-event grid](../results/tables/four_event_search.csv), [target box search](../results/tables/box_search.csv) and [QLP comparison](../results/tables/qlp_search.csv) record additional search results. Epochs and centers are BTJD, periods are in days, and durations are in days unless labeled in hours. In the four-event table `t0` through `t3` locate the four centers and `z0` through `z3` give the four individual scores. The [methods](../report/methods.md) explain the selection, units and limits.
