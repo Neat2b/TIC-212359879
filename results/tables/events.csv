@@ -1,0 +1,5 @@
+trial_cycle,sector,center_reference_BTJD,first_BTJD,last_BTJD,n_selected,nominal_cadence_s,date_TDB,depth_ppt,scatter_ppt,neighbor_877_depth_ppt,neighbor_877_scatter_ppt,measurement
+0,97,3936.85401000,3936.45535557,3937.25399487,346,200,2025-09-18,2.02796460,0.83471258,0.24648758,0.44700712,"fixed template, block or formal error floor"
+1,97,3953.45386385,3953.05525529,3953.85156036,345,200,2025-10-04,2.41344935,0.84948403,0.16926723,0.52677738,"fixed template, block or formal error floor"
+2,97,3970.05371770,3969.65473454,3970.45333282,346,200,2025-10-21,2.17297575,0.56000493,-0.29138856,0.34257855,"fixed template, block or formal error floor"
+3,97,3986.65357155,3986.25378726,3987.05236287,346,200,2025-11-07,2.77570540,0.63428889,0.25567046,0.41994371,"fixed template, block or formal error floor"

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: Please credit the archival surveys, Roth et al. (2026) and this analysis separately when
+  using these results. See the source notes.
+type: software
+title: TIC 212359879 — A tentative 16.6-day sequence in the TIC 212359879 field
+authors:
+- name: Independent T16 reanalysis project
+version: 0.1.0
+abstract: Four shallow losses about 16.6 days apart appear in Sector 97. They are distinct from
+  two deeper events in this blended field. The connection to other years is weak. This is a separate
+  exploratory case.
+keywords:
+- TESS
+- time series
+- transit photometry
+- eclipsing binaries
+- archival data

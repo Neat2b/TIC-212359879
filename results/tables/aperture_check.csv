@@ -1,0 +1,12 @@
+event,sector,role,n_before,n_core,n_after,status,single_ppt,box_ppt,single_base_e_s,box_base_e_s
+printed_0,3,diagnostic,8,2,10,insufficient coverage,,,,
+shallow_-153,3,diagnostic,5,5,6,measured,2.0027096,1.0159442,593.0477718,3550.4611558
+deep_0,3,different dip,10,9,9,measured,9.1019292,5.9829175,606.3303441,3534.8838781
+shallow_-109,30,diagnostic,0,0,0,insufficient coverage,,,,
+shallow_0,97,display,50,48,50,measured,1.4685543,1.2500123,914.3208624,4526.3242125
+printed_repeat_55,97,diagnostic,91,85,90,measured,-0.9941720,-0.3228730,911.9995073,4483.5675159
+deep_55,97,different dip,0,82,86,insufficient coverage,,,,
+shallow_1,97,display,51,48,50,measured,2.3621875,1.0938121,911.7943413,4443.9114183
+shallow_2,97,display,51,48,51,measured,2.0466301,1.0968059,894.4959313,4378.4058625
+shallow_3,97,display,50,48,51,measured,2.5624601,1.2156230,872.2102545,4357.6297854
+shallow_22,108,diagnostic,51,48,50,measured,0.9241502,0.7389482,990.8969129,4790.4805198
